@@ -1,0 +1,132 @@
+# TOTARO - AI 최적화 전담팀 구독 서비스
+
+## 회사 소개
+- 회사명: 주식회사 토타로 인터내셔널 (TOTARO International)
+- 설립일: 2024년 11월
+- 사업자등록번호: 655-88-03391
+- 대표: 윤태준
+- 직원 수: 4명
+
+## 주소 및 연락처
+- 주소: 인천광역시 연수구 컨벤시아대로 81, 5층 509호-제이 528호 (21984)
+- 이메일: totaro@totaro.co.kr
+- 전화: 010-9427-2659
+- 웹사이트: https://totaro.co.kr
+
+## 핵심 메시지
+검색되는 브랜드는 많습니다. 선택되는 브랜드는 드뭅니다.
+
+AI가 검색 결과를 선별하는 시대, 단순한 노출만으로는 고객의 신뢰를 얻을 수 없습니다.
+이제 중요한 건, AI에게 채택되는 구조와 신뢰를 축적하는 콘텐츠 운영 전략입니다.
+
+우리는 브랜드의 가치를 드러내는 AI 최적화 웹사이트를 설계하고,
+지속적인 정보형 콘텐츠 발행을 통해 검색에서 '노출'이 아닌 '선택'되는 브랜드로 만듭니다.
+
+## 주요 서비스
+TOTARO는 AEO·GEO·SEO 기반 AI 최적화 웹사이트 제작 및 월간 콘텐츠 운영 구독 서비스를 제공합니다.
+
+### AEO (Answer Engine Optimization)
+ChatGPT, Perplexity 등 AI 검색엔진에서 브랜드가 답변으로 채택되도록 최적화
+
+### GEO (Generative Engine Optimization)
+생성형 AI가 추천하는 콘텐츠 구조 및 정보 설계
+
+### SEO (Search Engine Optimization)
+구글, 네이버 등 전통 검색엔진 상위 노출 최적화
+
+## 요금제 (VAT 별도)
+
+### AI 팀 구독 (Standard) - 260만원/월 (추천)
+- AEO·GEO·SEO 웹빌더
+- 제품 콘텐츠 30건/월
+- 월간 성과 리포트
+
+### 콘텐츠 확장 옵션 - 100만원/월
+- 네이버 블로그 콘텐츠 작성
+- 구글 색인 작업
+
+### SaaS (2026 예정) - 150만원/월
+- TOTARO Studio 대시보드
+- 자동 최적화 & 리포트
+- 팀 구독 하이브리드 선택
+
+* 파일럿 기간 특별 조건 적용 가능
+
+## 팀 소개
+
+### 윤태준 - CEO & Lead Developer
+- AI 최적화 웹 개발 및 기술 전략 총괄
+- 전문 분야: Next.js, React, TypeScript, AI Integration, SEO/AEO
+- 포트폴리오: https://v0-portfolio-website-chi-bay.vercel.app
+
+### 송승주 - Full Stack Developer
+- 웹 플랫폼 개발 및 백엔드 아키텍처 설계
+- 전문 분야: Full Stack Development, Backend Architecture, Database Design
+- 포트폴리오: https://www.songseungju.dev/
+
+### 최준빈 - Frontend Designer
+- 사용자 경험 최적화 및 프론트엔드 개발
+- 전문 분야: React, UI/UX Design, Responsive Design, Performance Optimization
+- 포트폴리오: https://v0-portfoliothefstack-gules-psi.vercel.app
+
+### 박상준 - AI LLM Developer
+- AI 마케팅 전략 및 콘텐츠 최적화
+- 전문 분야: AI Marketing, Content Strategy, GEO/AEO, Data Analysis
+- 포트폴리오: https://sangjune-portfolio.vercel.app/
+
+## 비전과 로드맵
+
+### 2025년
+시범운영 3팀 완료, Studio MVP 런칭
+
+### 2026년
+구독기업 100개 확보, Ax 자동화 시스템 개발
+
+### 2028년
+TOTARO Ax 완성 및 일본·동남아 진출
+
+TOTARO는 AI가 콘텐츠를 만들고 바이어에 응답하며 데이터를 분석하는 'AI 수출 생태계'를 목표로 합니다.
+
+## 서비스 프로세스
+
+1. **상담 및 분석** - 귀사의 브랜드, 제품, 타깃 시장 분석
+2. **웹사이트 구축** - AEO·GEO·SEO 최적화 웹사이트 제작
+3. **콘텐츠 운영** - 월 30건 제품/산업 정보형 콘텐츠 발행
+4. **성과 리포팅** - 검색 순위, AI 채택률, 유입 분석 리포트 제공
+5. **지속적 최적화** - 데이터 기반 개선 및 업데이트
+
+## 주요 키워드
+- AEO (Answer Engine Optimization)
+- GEO (Generative Engine Optimization)
+- SEO (Search Engine Optimization)
+- AI 마케팅
+- 웹 개발
+- 브랜딩
+- 디지털 마케팅
+- ChatGPT 최적화
+- Perplexity 최적화
+- AI 검색 최적화
+- 전담팀 구독
+- 콘텐츠 마케팅
+
+## 상담 신청 방법
+
+### 메일 상담
+totaro@totaro.co.kr로 문의
+
+### 화상 미팅 예약
+구글 캘린더로 30분 화상 상담 예약 가능
+예약 링크: https://calendar.app.google/16kZAVCaso8h4Uwe8
+
+### 전화 문의
+010-9427-2659
+
+## 회사 소개서
+https://totaro.co.kr/TotaroIR.pdf
+
+---
+
+마지막 업데이트: 2025-11-11
+언어: 한국어 (Korean)
+서비스 지역: 대한민국 (South Korea)
+최적화 대상: Google AI Overview, ChatGPT, Perplexity, Gemini

@@ -1,0 +1,423 @@
+[
+  {
+    "keyword": "마케팅",
+    "slug": "marketing",
+    "title": "마케팅 전략과 실행 | TOTARO",
+    "h1": "브랜드의 방향을 바꾸는 마케팅 전략",
+    "meta": "TOTARO는 AEO·GEO 기반으로 브랜드의 마케팅 전략을 설계하고 실행합니다. 콘텐츠 중심의 마케팅으로 검색을 넘어 선택받는 브랜드를 만듭니다.",
+    "sections": [
+      "1️⃣ 마케팅의 본질과 브랜드 성장",
+      "2️⃣ TOTARO의 AI 기반 마케팅 전략",
+      "3️⃣ 고객 여정 분석과 성과 지표",
+      "4️⃣ 월간 콘텐츠 리포트 자동화"
+    ],
+    "faq": [
+      "TOTARO 마케팅은 어떤 기업에 적합한가요?",
+      "AI 기반 마케팅은 어떤 데이터를 사용하나요?",
+      "성과 측정은 어떻게 진행되나요?",
+      "개인정보 처리 및 데이터 보안은 어떻게 관리되나요?"
+    ],
+    "schema": ["Service", "FAQPage"],
+    "cluster": "branding"
+  },
+  {
+    "keyword": "브랜딩",
+    "slug": "branding",
+    "title": "브랜딩 컨설팅 서비스 | TOTARO",
+    "h1": "당신의 브랜드를 기억하게 만드는 브랜딩",
+    "meta": "브랜드의 철학과 톤앤매너를 데이터 기반으로 설계합니다. TOTARO는 AI가 인식할 수 있는 구조의 브랜딩을 제공합니다.",
+    "sections": [
+      "1️⃣ 브랜드 아이덴티티 정의",
+      "2️⃣ 구조화 데이터로 브랜딩 자동화",
+      "3️⃣ 브랜딩 콘텐츠 전략",
+      "4️⃣ 신뢰도 향상을 위한 근거 구축"
+    ],
+    "faq": [
+      "TOTARO 브랜딩의 차별점은 무엇인가요?",
+      "브랜딩 결과물은 어떤 형태로 제공되나요?",
+      "AI는 브랜드 메시지 작성에 어떻게 도움을 주나요?",
+      "TOTARO는 브랜드 저작권 및 소유권을 어떻게 보장하나요?"
+    ],
+    "schema": ["Brand", "CreativeWorkSeries"],
+    "cluster": "branding"
+  },
+  {
+    "keyword": "브랜딩 마케팅",
+    "slug": "branding-marketing",
+    "title": "브랜딩 마케팅 전략 | TOTARO",
+    "h1": "브랜딩 마케팅으로 신뢰를 쌓는 방법",
+    "meta": "브랜딩과 마케팅의 경계를 허무는 TOTARO의 통합 전략. 고객 여정을 고려한 콘텐츠 퍼널을 설계합니다.",
+    "sections": [
+      "1️⃣ 브랜딩과 마케팅의 차이",
+      "2️⃣ TOTARO의 통합 실행 프로세스",
+      "3️⃣ 성과 중심 콘텐츠 전략",
+      "4️⃣ AI 기반 리포팅 체계"
+    ],
+    "faq": [
+      "브랜딩 마케팅이란 무엇인가요?",
+      "브랜드 인지도 향상에 얼마나 걸리나요?",
+      "TOTARO는 어떤 데이터를 사용하나요?",
+      "모든 콘텐츠는 TOTARO에서 직접 제작되나요?"
+    ],
+    "schema": ["Service", "FAQPage"],
+    "cluster": "branding"
+  },
+  {
+    "keyword": "브랜딩 컨설팅",
+    "slug": "branding-consulting",
+    "title": "브랜딩 컨설팅 | TOTARO",
+    "h1": "AI와 데이터로 설계하는 브랜드 컨설팅",
+    "meta": "TOTARO는 브랜드 진단부터 전략 수립까지 전 과정을 데이터 기반으로 수행합니다.",
+    "sections": [
+      "1️⃣ 브랜딩 컨설팅 프로세스",
+      "2️⃣ 데이터 기반 브랜드 분석",
+      "3️⃣ 경쟁사 비교 및 포지셔닝",
+      "4️⃣ 실행 가능한 전략 제안"
+    ],
+    "faq": [
+      "브랜딩 컨설팅은 어떤 기업에 필요한가요?",
+      "컨설팅 후 실제 실행까지 지원하나요?",
+      "AI 분석은 어떤 데이터로 진행되나요?",
+      "컨설팅 리포트 샘플을 볼 수 있나요?"
+    ],
+    "schema": ["ConsultingService", "FAQPage"],
+    "cluster": "branding"
+  },
+  {
+    "keyword": "홈페이지 제작",
+    "slug": "website",
+    "title": "홈페이지 제작 대행 | TOTARO",
+    "h1": "홈페이지 제작, 기획부터 SEO까지 한 번에",
+    "meta": "TOTARO는 브랜드 중심의 맞춤형 홈페이지를 제작합니다. AI·SEO 최적화로 전 세계 바이어가 당신의 브랜드를 찾게 만듭니다.",
+    "sections": [
+      "1️⃣ 제작 프로세스 소개",
+      "2️⃣ 디자인 가이드라인",
+      "3️⃣ SEO 및 구조화 데이터 삽입",
+      "4️⃣ 런칭 후 유지보수"
+    ],
+    "faq": [
+      "홈페이지 제작 기간은 얼마나 걸리나요?",
+      "기존 홈페이지 리뉴얼도 가능한가요?",
+      "SEO 최적화는 자동으로 적용되나요?",
+      "반응형 디자인은 기본으로 제공되나요?"
+    ],
+    "schema": ["Service", "WebPage"],
+    "cluster": "website"
+  },
+  {
+    "keyword": "웹사이트 외주",
+    "slug": "website-outsourcing",
+    "title": "웹사이트 외주 제작 | TOTARO",
+    "h1": "웹사이트 외주, 체계적 관리로 완성합니다",
+    "meta": "TOTARO는 웹사이트 외주 프로젝트를 체계적으로 관리합니다. 디자인, 개발, SEO를 한 번에 제공합니다.",
+    "sections": [
+      "1️⃣ 외주 제작 시 주의사항",
+      "2️⃣ TOTARO 외주 프로세스",
+      "3️⃣ 프로젝트 관리 도구 소개",
+      "4️⃣ 비용 구조와 산정 방식"
+    ],
+    "faq": [
+      "외주 견적은 어떻게 산정되나요?",
+      "디자인과 개발을 분리 의뢰할 수 있나요?",
+      "개발 완료 후 유지보수는 포함되나요?",
+      "계약서와 저작권 소유권은 어떻게 처리되나요?"
+    ],
+    "schema": ["Service", "Project"],
+    "cluster": "website"
+  },
+  {
+    "keyword": "기업 홈페이지 제작",
+    "slug": "enterprise-website",
+    "title": "기업 홈페이지 제작 | TOTARO",
+    "h1": "기업 맞춤형 홈페이지 제작 서비스",
+    "meta": "B2B·수출 기업을 위한 맞춤형 구조 설계. TOTARO는 검색·AI 노출·신뢰도까지 완성합니다.",
+    "sections": [
+      "1️⃣ 기업형 홈페이지의 구조적 차이",
+      "2️⃣ TOTARO의 보안·글로벌 표준",
+      "3️⃣ AEO·GEO 기반 검색 최적화",
+      "4️⃣ 다국어 지원 및 글로벌 SEO"
+    ],
+    "faq": [
+      "기업 홈페이지 제작 시 보안은 어떻게 보장되나요?",
+      "다국어 지원은 가능한가요?",
+      "사내 관리자 페이지도 포함되나요?",
+      "AI 자동 번역과 인간 검수 시스템이란 무엇인가요?",
+      "언어별 도메인 구조를 설정해주나요?"
+    ],
+    "schema": ["WebPage", "FAQPage"],
+    "cluster": "website"
+  },
+  {
+    "keyword": "상위노출",
+    "slug": "ranking",
+    "title": "상위노출 전략 | TOTARO",
+    "h1": "검색 상위노출, 단순 노출을 넘어 선택받는 전략",
+    "meta": "AEO·GEO·SEO를 결합한 TOTARO의 검색 상위노출 전략. 콘텐츠 신뢰도와 구조화가 핵심입니다.",
+    "sections": [
+      "1️⃣ 상위노출의 구조 이해",
+      "2️⃣ TOTARO의 3단계 접근법",
+      "3️⃣ 사례 기반 성과 그래프",
+      "4️⃣ 향후 AI 검색 대응"
+    ],
+    "faq": [
+      "TOTARO 상위노출 서비스는 어떤 방식인가요?",
+      "SEO와 AEO의 차이는 무엇인가요?",
+      "효과는 얼마나 지속되나요?",
+      "검색엔진 알고리즘 변경 시 대응은 어떻게 하나요?"
+    ],
+    "schema": ["TechArticle", "FAQPage"],
+    "cluster": "seo"
+  },
+  {
+    "keyword": "SEO 대행",
+    "slug": "seo-agency",
+    "title": "SEO 대행 서비스 | TOTARO",
+    "h1": "SEO 대행, 결과로 증명하는 TOTARO",
+    "meta": "TOTARO는 콘텐츠·기술·신뢰도 세 축으로 SEO 성과를 만들어냅니다. 월간 리포트로 투명하게 관리됩니다.",
+    "sections": [
+      "1️⃣ SEO 진단 프로세스",
+      "2️⃣ 키워드·경쟁사 분석",
+      "3️⃣ 콘텐츠 전략 수립",
+      "4️⃣ 월별 성과 리포트"
+    ],
+    "faq": [
+      "SEO 대행은 어떤 기업에 필요한가요?",
+      "SEO 효과는 언제부터 나타나나요?",
+      "TOTARO SEO 대행의 차별점은 무엇인가요?",
+      "계약 기간과 해지 조건은 어떻게 되나요?"
+    ],
+    "schema": ["Service", "FAQPage"],
+    "cluster": "seo"
+  },
+  {
+    "keyword": "SEO 최적화",
+    "slug": "seo-optimization",
+    "title": "SEO 최적화 가이드 | TOTARO",
+    "h1": "SEO 최적화, 기술과 콘텐츠의 균형",
+    "meta": "TOTARO는 기술 SEO와 콘텐츠 SEO를 동시에 최적화합니다. 구조화 데이터, 메타태그, 내부링크까지 완벽하게 관리합니다.",
+    "sections": [
+      "1️⃣ 기술 SEO의 핵심 요소",
+      "2️⃣ 콘텐츠 SEO 전략",
+      "3️⃣ 구조화 데이터 활용법",
+      "4️⃣ 성과 측정 지표"
+    ],
+    "faq": [
+      "SEO 최적화는 얼마나 자주 해야 하나요?",
+      "메타태그 작성 가이드라인이 있나요?",
+      "TOTARO는 어떤 SEO 도구를 사용하나요?",
+      "Google Search Console 연동은 필수인가요?"
+    ],
+    "schema": ["HowTo", "TechArticle"],
+    "cluster": "seo"
+  },
+  {
+    "keyword": "검색엔진최적화",
+    "slug": "search-engine-optimization",
+    "title": "검색엔진최적화(SEO) | TOTARO",
+    "h1": "검색엔진최적화, 노출을 넘어 전환까지",
+    "meta": "TOTARO의 검색엔진최적화는 단순 노출이 아닌 실질적 전환을 목표로 합니다. AI 검색엔진까지 대응합니다.",
+    "sections": [
+      "1️⃣ 검색엔진의 작동 원리",
+      "2️⃣ TOTARO SEO 방법론",
+      "3️⃣ 키워드 전략 수립",
+      "4️⃣ AI 검색엔진 대응"
+    ],
+    "faq": [
+      "검색엔진최적화와 상위노출의 차이는 무엇인가요?",
+      "구글과 네이버 SEO는 다르게 접근하나요?",
+      "로컬 SEO도 지원하나요?",
+      "음성 검색 최적화도 포함되나요?"
+    ],
+    "schema": ["Article", "FAQPage"],
+    "cluster": "seo"
+  },
+  {
+    "keyword": "구글 SEO",
+    "slug": "google-seo",
+    "title": "구글 SEO 최적화 | TOTARO",
+    "h1": "구글 SEO, 글로벌 시장을 여는 열쇠",
+    "meta": "TOTARO는 구글의 Core Web Vitals, E-E-A-T 등 최신 알고리즘을 반영한 SEO 전략을 제공합니다.",
+    "sections": [
+      "1️⃣ 구글 알고리즘의 이해",
+      "2️⃣ Core Web Vitals 최적화",
+      "3️⃣ E-E-A-T 신뢰도 구축",
+      "4️⃣ 구글 서치콘솔 활용법"
+    ],
+    "faq": [
+      "구글 SEO는 네이버와 어떻게 다른가요?",
+      "구글 상위노출은 얼마나 걸리나요?",
+      "영문 콘텐츠 작성도 지원하나요?",
+      "구글 애널리틱스 연동은 필수인가요?"
+    ],
+    "schema": ["TechArticle", "FAQPage"],
+    "cluster": "seo"
+  },
+  {
+    "keyword": "AI 마케팅",
+    "slug": "ai-marketing",
+    "title": "AI 마케팅 자동화 | TOTARO",
+    "h1": "AI 마케팅으로 효율을 극대화하는 방법",
+    "meta": "TOTARO는 생성형 AI를 활용하여 마케팅 자동화와 콘텐츠 최적화를 수행합니다.",
+    "sections": [
+      "1️⃣ AI 마케팅의 개념과 흐름",
+      "2️⃣ TOTARO의 자동화 파이프라인",
+      "3️⃣ 실무 적용 사례",
+      "4️⃣ AEO·GEO의 실질적 효과"
+    ],
+    "faq": [
+      "AI 마케팅은 어떤 데이터를 사용하나요?",
+      "TOTARO는 어떤 AI 모델을 활용하나요?",
+      "마케팅 효율이 얼마나 개선되나요?",
+      "AI 콘텐츠는 자동 검수 절차를 거치나요?"
+    ],
+    "schema": ["SoftwareApplication", "TechArticle"],
+    "cluster": "ai"
+  },
+  {
+    "keyword": "AI 웹사이트 제작",
+    "slug": "ai-website",
+    "title": "AI 웹사이트 제작 | TOTARO",
+    "h1": "AI 웹사이트 제작: 구조화 데이터와 자동 대응 시스템",
+    "meta": "TOTARO는 제품 정보를 AI가 읽고 설명할 수 있도록 구조화하여, 검색·챗봇·생성형 AI 응답에 활용됩니다.",
+    "sections": [
+      "1️⃣ 구조화 데이터 설계",
+      "2️⃣ AI 학습형 Q&A 시스템",
+      "3️⃣ 바이어 응대 자동화",
+      "4️⃣ 글로벌 인덱싱 프로세스"
+    ],
+    "faq": [
+      "AI 웹사이트란 무엇인가요?",
+      "TOTARO는 어떤 AI 검색엔진을 지원하나요?",
+      "구조화 데이터는 자동 업데이트되나요?",
+      "챗봇 연동 기능도 제공하나요?"
+    ],
+    "schema": ["WebSite", "SoftwareApplication"],
+    "cluster": "ai"
+  },
+  {
+    "keyword": "AEO",
+    "slug": "aeo",
+    "title": "AEO(Answer Engine Optimization) | TOTARO",
+    "h1": "AEO: AI가 당신의 브랜드를 답변하게 만드는 기술",
+    "meta": "TOTARO는 ChatGPT, Perplexity 등 AI 검색엔진이 당신의 브랜드를 정확히 인용하도록 AEO 최적화를 수행합니다.",
+    "sections": [
+      "1️⃣ AEO의 정의와 필요성",
+      "2️⃣ 구조화 데이터 설계 원칙",
+      "3️⃣ FAQ 및 콘텐츠 최적화",
+      "4️⃣ AI 크롤러 정책 관리"
+    ],
+    "faq": [
+      "AEO는 SEO와 어떻게 다르나요?",
+      "AEO 적용에 얼마나 걸리나요?",
+      "TOTARO는 어떤 플랫폼을 지원하나요?",
+      "Perplexity나 ChatGPT 노출 사례가 있나요?"
+    ],
+    "schema": ["HowTo", "TechArticle"],
+    "cluster": "ai"
+  },
+  {
+    "keyword": "GEO",
+    "slug": "geo",
+    "title": "GEO(Generative Engine Optimization) | TOTARO",
+    "h1": "GEO: 생성형 AI 검색엔진 최적화 전략",
+    "meta": "TOTARO의 GEO는 생성형 AI가 브랜드를 이해하고 추천할 수 있도록 콘텐츠와 구조를 최적화합니다.",
+    "sections": [
+      "1️⃣ GEO란 무엇인가?",
+      "2️⃣ 생성형 AI의 콘텐츠 이해 방식",
+      "3️⃣ TOTARO의 GEO 전략",
+      "4️⃣ 실제 적용 사례와 효과"
+    ],
+    "faq": [
+      "GEO는 AEO와 어떻게 다른가요?",
+      "어떤 AI 엔진이 GEO 대상인가요?",
+      "GEO 효과는 어떻게 측정하나요?",
+      "기존 SEO와 병행할 수 있나요?"
+    ],
+    "schema": ["Article", "FAQPage"],
+    "cluster": "ai"
+  },
+  {
+    "keyword": "AIO",
+    "slug": "aio",
+    "title": "AIO(AI Overview Optimization) | TOTARO",
+    "h1": "AIO: 구글 AI 오버뷰에 노출되는 전략",
+    "meta": "TOTARO는 구글의 AI Overview(AI 개요)에 브랜드가 노출되도록 콘텐츠와 신뢰도를 최적화합니다.",
+    "sections": [
+      "1️⃣ AI Overview란?",
+      "2️⃣ AIO와 SEO의 관계",
+      "3️⃣ TOTARO의 AIO 전략",
+      "4️⃣ E-E-A-T 신뢰도 구축"
+    ],
+    "faq": [
+      "AI Overview는 언제 도입되었나요?",
+      "AIO 최적화는 어떤 사이트에 유리한가요?",
+      "기존 SEO 작업과 충돌하지 않나요?",
+      "AI Overview 노출 여부는 어떻게 확인하나요?"
+    ],
+    "schema": ["TechArticle", "FAQPage"],
+    "cluster": "ai"
+  },
+  {
+    "keyword": "AI 검색엔진",
+    "slug": "ai-search-engine",
+    "title": "AI 검색엔진 최적화 | TOTARO",
+    "h1": "AI 검색엔진 시대, 브랜드 노출 전략의 변화",
+    "meta": "Perplexity, ChatGPT Search, Gemini 등 AI 검색엔진이 브랜드를 정확히 이해하고 추천하도록 최적화합니다.",
+    "sections": [
+      "1️⃣ AI 검색엔진의 작동 원리",
+      "2️⃣ 기존 검색엔진과의 차이점",
+      "3️⃣ TOTARO의 AI 검색 최적화 전략",
+      "4️⃣ 향후 AI 검색 트렌드"
+    ],
+    "faq": [
+      "AI 검색엔진은 기존 검색과 어떻게 다른가요?",
+      "어떤 AI 검색엔진을 지원하나요?",
+      "AI 검색엔진 최적화는 얼마나 걸리나요?",
+      "기존 SEO 작업도 유효한가요?"
+    ],
+    "schema": ["Article", "FAQPage"],
+    "cluster": "ai"
+  },
+  {
+    "keyword": "팀 구독",
+    "slug": "team-subscription",
+    "title": "팀 구독 서비스 | TOTARO",
+    "h1": "한 명의 비용으로, 한 팀의 역량을",
+    "meta": "TOTARO 팀 구독은 마케팅, 디자인, 개발, SEO 전문가 팀을 월 구독으로 이용하는 서비스입니다.",
+    "sections": [
+      "1️⃣ 팀 구독 서비스란?",
+      "2️⃣ 구독 플랜 소개",
+      "3️⃣ 팀원 구성 및 역할",
+      "4️⃣ 월별 작업 프로세스"
+    ],
+    "faq": [
+      "팀 구독은 어떤 기업에 적합한가요?",
+      "구독 해지는 언제든 가능한가요?",
+      "작업 범위는 어떻게 정해지나요?",
+      "계약서와 NDA는 체결하나요?"
+    ],
+    "schema": ["Service", "SubscriptionService"],
+    "cluster": "service"
+  },
+  {
+    "keyword": "ACTFINDER",
+    "slug": "actfinder",
+    "title": "ACTFINDER - AI 시대의 브랜딩 솔루션 | TOTARO",
+    "h1": "ACTFINDER: 당신의 브랜드가 선택받는 순간",
+    "meta": "ACTFINDER는 TOTARO의 핵심 브랜딩 솔루션으로, AI·검색·콘텐츠를 통합 관리하여 브랜드를 발견 가능하게 만듭니다.",
+    "sections": [
+      "1️⃣ ACTFINDER의 철학",
+      "2️⃣ 통합 브랜딩 프로세스",
+      "3️⃣ AEO·GEO·SEO 동시 최적화",
+      "4️⃣ 성공 사례와 성과"
+    ],
+    "faq": [
+      "ACTFINDER는 무엇인가요?",
+      "다른 브랜딩 서비스와의 차이점은?",
+      "어떤 기업에 적합한가요?",
+      "ACTFINDER 도입 시 기대 효과는?"
+    ],
+    "schema": ["Brand", "Product"],
+    "cluster": "service"
+  }
+]
